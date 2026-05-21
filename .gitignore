@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Large machine learning weights
+*.pt
+
+# YOLO automatic run output directories
+runs/
+
+# Processed outputs
+output_*
+assets/output_*
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db

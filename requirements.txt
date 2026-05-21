@@ -1,0 +1,5 @@
+opencv-python>=4.13.0
+ultralytics>=8.4.52
+streamlit>=1.57.0
+pillow>=12.2.0
+numpy>=2.4.6
