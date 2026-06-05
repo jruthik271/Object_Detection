@@ -66,8 +66,8 @@ conf_threshold = st.sidebar.slider(
 
 st.sidebar.markdown("---")
 st.sidebar.info(
-    "**Day 7 Milestone**\n\n"
-    "This web app processes images completely locally inside your virtual environment."
+    "**Local Execution**\n\n"
+    "This web application processes all images locally inside your virtual environment."
 )
 
 # 5. Image Upload Mode
