@@ -1,6 +1,7 @@
 # pyrefly: ignore [missing-import]
 import cv2
 import time
+# pyrefly: ignore [missing-import]
 from ultralytics import YOLO
 
 def main():

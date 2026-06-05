@@ -1,8 +1,10 @@
 # pyrefly: ignore [missing-import]
 import streamlit as st
+# pyrefly: ignore [missing-import]
 import cv2
 import numpy as np
 from PIL import Image
+# pyrefly: ignore [missing-import]
 from ultralytics import YOLO
 
 # 1. Set Page Configuration for premium design
@@ -131,3 +133,7 @@ if uploaded_file is not None:
 else:
     # Beautiful welcome notice when no image is uploaded
     st.info("💡 Please upload an image above to start object detection.")
+
+
+
+

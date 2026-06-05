@@ -2,6 +2,7 @@
 import cv2
 import os
 import sys
+# pyrefly: ignore [missing-import]
 from ultralytics import YOLO
 
 def main():
